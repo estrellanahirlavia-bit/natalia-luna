@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Natalia Luna</title>
+<meta name="claude:search" content="Sitio web de Natalia Luna, guía de autoconocimiento, instructora de yoga y acompañante de procesos en Villa de las Rosas, Traslasierra, Córdoba. Presenta sus sesiones a distancia (lectura de alma, astrocanalización, armonización energética) y la sesión presencial de Reseteo, con contacto directo por WhatsApp e Instagram. Página de una sola columna con estética lunar y tono calmo." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Mulish:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<style>
+  /* Mundo visual único: noche lunar de Traslasierra — fondo ciruela/noche, luz de luna, acento oro suave.
+     Layout: una sola columna centrada, lectura vertical pausada, glows radiales sutiles. */
+  :root {
+    --night:       #1b1626;
+    --night-deep:  #15101f;
+    --panel:       #241d31;
+    --panel-soft:  #2c2438;
+    --moon:        #f3ecdf;   /* luz de luna / texto principal */
+    --mist:        #c7bcd4;   /* texto secundario */
+    --mist-dim:    #9a8fac;
+    --gold:        #d9b86a;   /* oro suave / acento */
+    --gold-soft:   #e8d19a;
+    --line:        rgba(216,184,106,0.22);
+    --line-soft:   rgba(199,188,212,0.14);
+    color-scheme: dark;
+    --maxw: 44rem;
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    background:
+      radial-gradient(1100px 620px at 78% -8%, rgba(217,184,106,0.12), transparent 60%),
+      radial-gradient(900px 700px at 12% 108%, rgba(124,104,158,0.16), transparent 62%),
+      var(--night);
+    color: var(--moon);
+    font-family: "Mulish", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+    font-weight: 400;
+    line-height: 1.72;
+    font-size: 1.0625rem;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  .wrap {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+
+  /* ---- Tipografía ---- */
+  h1, h2, h3 {
+    font-family: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+    font-weight: 500;
+    text-wrap: balance;
+    margin: 0;
+    letter-spacing: 0.01em;
+  }
+
+  .eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.32em;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin: 0 0 1rem;
+  }
+
+  p { margin: 0 0 1.1rem; color: var(--mist); }
+  p strong { color: var(--moon); font-weight: 600; }
+  em { color: var(--mist); }
+
+  a { color: var(--gold-soft); text-decoration: none; }
+  a:hover { text-decoration: underline; text-underline-offset: 3px; }
+
+  :focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+
+  /* ---- Luna decorativa ---- */
+  .moon {
+    width: 70px; height: 70px;
+    border-radius: 50%;
+    margin: 0 auto 2rem;
+    background: radial-gradient(circle at 34% 32%, #fbf6ea, #e6dcc6 55%, #c9bda0 100%);
+    box-shadow:
+      0 0 0 1px rgba(243,236,223,0.25),
+      0 0 38px 6px rgba(233,209,154,0.3),
+      inset -14px -12px 24px rgba(90,74,54,0.35);
+    position: relative;
+  }
+  .moon::after {
+    content: "";
+    position: absolute; inset: 0;
+    border-radius: 50%;
+    background:
+      radial-gradient(7px 7px at 62% 40%, rgba(120,104,80,0.25), transparent 70%),
+      radial-gradient(5px 5px at 44% 64%, rgba(120,104,80,0.22), transparent 70%),
+      radial-gradient(4px 4px at 70% 66%, rgba(120,104,80,0.2), transparent 70%);
+  }
+
+  /* ---- Hero ---- */
+  header.hero {
+    text-align: center;
+    padding: clamp(4rem, 12vh, 7rem) 0 clamp(3rem, 7vh, 4.5rem);
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 7vw, 4rem);
+    line-height: 1.08;
+    color: var(--moon);
+    margin-bottom: 1.4rem;
+  }
+  .hero .sub {
+    font-size: 1.15rem;
+    color: var(--mist);
+    max-width: 34rem;
+    margin: 0 auto 2.2rem;
+  }
+  .hero .name {
+    font-size: 0.74rem;
+    letter-spacing: 0.34em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 1.6rem;
+    font-weight: 600;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    font-family: "Mulish", sans-serif;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    padding: 0.85rem 1.7rem;
+    border-radius: 999px;
+    border: 1px solid var(--gold);
+    color: var(--night-deep);
+    background: linear-gradient(180deg, var(--gold-soft), var(--gold));
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    box-shadow: 0 10px 30px -12px rgba(217,184,106,0.5);
+  }
+  .btn:hover { transform: translateY(-2px); text-decoration: none; box-shadow: 0 16px 34px -12px rgba(217,184,106,0.6); }
+  .btn.ghost {
+    background: transparent;
+    color: var(--gold-soft);
+    border-color: var(--line);
+    box-shadow: none;
+  }
+  .btn.ghost:hover { border-color: var(--gold); background: rgba(217,184,106,0.07); }
+
+  .btn svg { width: 1.05em; height: 1.05em; }
+
+  /* ---- Secciones ---- */
+  section { padding: clamp(2.8rem, 6vh, 4rem) 0; }
+  section + section { border-top: 1px solid var(--line-soft); }
+
+  section h2 {
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    color: var(--moon);
+    margin-bottom: 1.4rem;
+  }
+
+  /* ---- Retrato (Sobre mí) ---- */
+  .about-grid {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 2rem;
+    align-items: start;
+  }
+  .portrait {
+    margin: 0;
+    position: relative;
+  }
+  .portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 18px;
+    border: 1px solid var(--line);
+    box-shadow:
+      0 18px 48px -18px rgba(0,0,0,0.6),
+      0 0 40px -10px rgba(217,184,106,0.22);
+  }
+  .portrait figcaption {
+    text-align: center;
+    margin-top: 0.85rem;
+    font-family: "Cormorant Garamond", serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--gold-soft);
+  }
+  .about-grid .about-text h2 { margin-bottom: 1.1rem; }
+  @media (max-width: 620px) {
+    .about-grid { grid-template-columns: 1fr; gap: 1.6rem; }
+    .portrait { max-width: 240px; margin: 0 auto; }
+  }
+
+  .lead {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--mist);
+    border-left: 2px solid var(--line);
+    padding-left: 1.2rem;
+    margin-bottom: 2rem;
+  }
+
+  /* ---- Lista de servicios ---- */
+  .services { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.6rem; }
+  .service {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+    padding: 1.05rem 1.3rem;
+    background: var(--panel);
+    border: 1px solid var(--line-soft);
+    border-radius: 14px;
+    transition: border-color 0.2s ease, background 0.2s ease;
+  }
+  .service:hover { border-color: var(--line); background: var(--panel-soft); }
+  .service .title {
+    font-family: "Cormorant Garamond", serif;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--moon);
+    line-height: 1.2;
+  }
+  .tag {
+    font-size: 0.68rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: 0.28rem 0.7rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .tag.dist { color: var(--mist); background: rgba(199,188,212,0.1); border: 1px solid var(--line-soft); }
+  .tag.pres { color: var(--gold-soft); background: rgba(217,184,106,0.12); border: 1px solid var(--line); }
+
+  /* ---- Grupos ---- */
+  .group-card {
+    background: var(--panel);
+    border: 1px solid var(--line-soft);
+    border-radius: 16px;
+    padding: 1.5rem 1.6rem;
+    margin-bottom: 1rem;
+  }
+  .group-card h3 {
+    font-size: 1.6rem;
+    color: var(--moon);
+    margin-bottom: 0.5rem;
+  }
+  .group-card p { margin-bottom: 0; font-size: 0.98rem; }
+  .group-card p em { color: var(--mist-dim); }
+
+  /* ---- Contacto ---- */
+  .contact {
+    text-align: center;
+  }
+  .contact .lead { border: 0; padding: 0; text-align: center; max-width: 36rem; margin: 0 auto 2.2rem; font-style: normal; color: var(--mist); }
+  .contact-actions {
+    display: flex;
+    justify-content: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.4rem;
+  }
+  .details {
+    display: grid;
+    gap: 0.9rem;
+    max-width: 30rem;
+    margin: 0 auto;
+    text-align: left;
+  }
+  .detail {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+    padding: 0.9rem 1.1rem;
+    background: var(--panel);
+    border: 1px solid var(--line-soft);
+    border-radius: 12px;
+  }
+  .detail .ico {
+    flex: 0 0 auto;
+    width: 1.5rem; height: 1.5rem;
+    color: var(--gold);
+    margin-top: 0.15rem;
+  }
+  .detail .ico svg { width: 100%; height: 100%; }
+  .detail .k { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mist-dim); font-weight: 600; margin-bottom: 0.1rem; }
+  .detail .v { color: var(--moon); font-weight: 500; }
+  .detail .v a { color: var(--moon); }
+  .detail .v span { display: block; color: var(--mist-dim); font-weight: 400; font-size: 0.92rem; margin-top: 0.15rem; }
+
+  /* ---- Footer ---- */
+  footer {
+    text-align: center;
+    padding: 3rem 0 3.5rem;
+    border-top: 1px solid var(--line-soft);
+    color: var(--mist-dim);
+    font-size: 0.85rem;
+  }
+  footer .sig { font-family: "Cormorant Garamond", serif; font-size: 1.3rem; color: var(--gold-soft); font-style: italic; }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; }
+  }
+</style>
+</head>
+<body>
+
+  <!-- 1. INICIO -->
+  <header class="hero">
+    <div class="wrap">
+      <div class="moon" aria-hidden="true"></div>
+      <p class="name">Natalia Luna</p>
+      <h1>Acompañamiento y guía para el autoconocimiento profundo</h1>
+      <p class="sub">Un espacio para reconectar con tu coherencia interna, escuchar tu intuición y habitar tus procesos con mayor claridad y calma.</p>
+      <a class="btn" href="#sesiones">Ver sesiones y propuestas</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- 2. SOBRE MÍ -->
+    <section id="sobre-mi">
+      <p class="eyebrow">Sobre mí</p>
+      <div class="about-grid">
+        <figure class="portrait">
+          <img src="natalia.jpg" alt="Natalia Luna, guía de autoconocimiento" />
+          <figcaption>Natalia Luna</figcaption>
+        </figure>
+        <div class="about-text">
+          <h2>Soy Natalia Luna</h2>
+          <p>Guía de autoconocimiento, instructora de yoga y acompañante en procesos de autoconocimiento. Mi trabajo nace desde la certeza de la función que vine a cumplir a esta tierra, y lo ejerzo gracias a los dones recibidos: clarividencia, mediumnidad, clarisintiencia, activación de memorias de «vidas pasadas», emanación de energía curativa y lectura del inconsciente.</p>
+          <p>Para mí, el transcurso de la vida en esta tierra es, en sí mismo, el camino espiritual. Esa es mi filosofía de vida, y pongo estos dones al servicio únicamente para la profundización del camino espiritual de cada ser humano que lo convoque.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SESIONES Y ACOMPAÑAMIENTOS -->
+    <section id="sesiones">
+      <p class="eyebrow">Sesiones y acompañamientos</p>
+      <h2>Sesiones individuales</h2>
+      <p class="lead">Todas las sesiones individuales se realizan a distancia, a excepción de la sesión de Reseteo, que es presencial. Si no sabés por dónde empezar, podés escribirme por WhatsApp y te sugiero qué propuesta se adapta mejor a lo que necesitás en este momento.</p>
+
+      <ul class="services">
+        <li class="service">
+          <span class="title">Lectura de Alma</span>
+          <span class="tag dist">A distancia</span>
+        </li>
+        <li class="service">
+          <span class="title">Astrocanalización</span>
+          <span class="tag dist">A distancia</span>
+        </li>
+        <li class="service">
+          <span class="title">Revolución Solar Oracular</span>
+          <span class="tag dist">A distancia</span>
+        </li>
+        <li class="service">
+          <span class="title">Armonización y Limpieza Energética</span>
+          <span class="tag dist">A distancia</span>
+        </li>
+        <li class="service">
+          <span class="title">Limpieza y Armonización de Espacios</span>
+          <span class="tag dist">A distancia</span>
+        </li>
+        <li class="service">
+          <span class="title">Reseteo · Sesión somática y de calma</span>
+          <span class="tag pres">Presencial</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 4. GRUPOS Y SEMINARIOS -->
+    <section id="grupos">
+      <p class="eyebrow">Grupos y seminarios</p>
+      <h2>Procesos compartidos</h2>
+
+      <div class="group-card">
+        <h3>Grupo de Autoconocimiento</h3>
+        <p>Un espacio grupal para profundizar el camino de autoconocimiento en compañía.</p>
+      </div>
+
+      <div class="group-card">
+        <h3>Seminario para el Desarrollo de los Dones</h3>
+        <p><em>Propuesta itinerante: disponible para llevar a otras ciudades o espacios si se convoca y prepara al grupo previamente. Solicitá previamente el programa detallado.</em></p>
+      </div>
+
+      <div class="group-card">
+        <h3>Acompañamiento Afectivo y Escucha Activa</h3>
+        <p><em>A distancia.</em></p>
+      </div>
+    </section>
+
+    <!-- 5. CONTACTO -->
+    <section id="contacto" class="contact">
+      <p class="eyebrow">Contacto</p>
+      <h2>¿No sabés qué sesión elegir?</h2>
+      <p class="lead">Escribime por WhatsApp y, a partir de lo que estés atravesando, te sugiero cuál de las propuestas es más acorde a lo que necesitás.</p>
+
+      <div class="contact-actions">
+        <a class="btn" href="https://wa.me/5493544409562" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 01-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.44 9.44 0 01-1.44-5.02c0-5.2 4.24-9.44 9.46-9.44 2.53 0 4.9.99 6.68 2.78a9.37 9.37 0 012.76 6.67c0 5.2-4.24 9.45-9.45 9.45zm8.04-17.49A11.3 11.3 0 0012.05.7C5.8.7.72 5.78.72 12.03c0 2 .52 3.95 1.52 5.67L.63 23.5l5.95-1.56a11.3 11.3 0 005.46 1.39h.01c6.25 0 11.33-5.08 11.33-11.33 0-3.03-1.18-5.87-3.32-8.01z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <a class="btn ghost" href="https://instagram.com/natalialunasensorial" target="_blank" rel="noopener">Ver Instagram</a>
+      </div>
+
+      <div class="details">
+        <div class="detail">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.76-1.66-2.06-.17-.3-.02-.46.13-.61.14-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.6-.92-2.2-.24-.58-.49-.5-.67-.5l-.57-.01c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg></span>
+          <div>
+            <div class="k">WhatsApp</div>
+            <div class="v"><a href="https://wa.me/5493544409562" target="_blank" rel="noopener">+54 9 3544 409562</a></div>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></span>
+          <div>
+            <div class="k">Instagram</div>
+            <div class="v"><a href="https://instagram.com/natalialunasensorial" target="_blank" rel="noopener">@natalialunasensorial</a></div>
+          </div>
+        </div>
+        <div class="detail">
+          <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 10-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <div>
+            <div class="k">Ubicación</div>
+            <div class="v">Villa de las Rosas, Traslasierra, Córdoba
+              <span>Sesiones individuales y acompañamiento afectivo a distancia; Reseteo presencial.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="sig">Natalia Luna</p>
+      <p>Guía de autoconocimiento · Villa de las Rosas, Traslasierra, Córdoba · WhatsApp +54 9 3544 409562</p>
+    </div>
+  </footer>
+
+</body>
+</html>
